@@ -8,6 +8,11 @@ All notable changes to this project are documented in this file. The format foll
 
 ### Added
 
+- **Update interval.** When *Auto polling* is on, the soundbar is read every *Update interval*
+  seconds (10 to 86400, default 30, as before). Both settings can be changed later from the
+  integration's *Configure* dialog, without removing the integration.
+- **Refresh button** (a diagnostic entity): reads the soundbar now. It also works while the
+  soundbar is unavailable, which makes it a one-tap retry.
 - **Yamaha SR-C30A support** through a new *Model* choice in the setup form (SR-C20A or SR-C30A).
   The SR-C30A volume goes from 0 to 50 (the SR-C20A: 0 to 60), the program *Movie* is called
   *3D Movie*, and there is a *Stereo* sound mode, read from the Stereo flag in the status frame.
